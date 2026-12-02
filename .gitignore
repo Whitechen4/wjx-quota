@@ -1,0 +1,25 @@
+# 构建产物
+build/
+dist/
+*.spec.bak
+*.exe
+
+# 运行时数据（含问卷缓存、截图、浏览器配置）
+data/
+evidence/
+_chromeprofile/
+_tmp*/
+__pycache__/
+*.pyc
+*.log
+
+# 具体问卷的抓取结果与答卷计划（含真实数据，不入库）
+schema.json
+schema_*.json
+plans*.json
+*.xlsx
+
+# 依赖目录
+pylibs/
+vendor/
+drivers/
